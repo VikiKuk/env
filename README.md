@@ -1,4 +1,4 @@
-![CI](https://github.com/VikiKuk/env/actions/workflows/node.js.yml/badge.svg)
+![CI](https://github.com/VikiKuk/env/actions/workflows/web.yml/badge.svg)
 
 # Webpack5
 
